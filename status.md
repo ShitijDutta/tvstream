@@ -1,6 +1,6 @@
 # Channel status
 
-Generated 2026-12-20 21:52 UTC (2026-12-21 03:22 IST).
+Generated 2026-12-21 06:02 UTC (2026-12-21 11:32 IST).
 
 `GEO?` means the checker (which may run outside India) was blocked;
 the stream is still included and usually plays fine from home.
@@ -9,62 +9,62 @@ the stream is still included and usually plays fine from home.
 | # | Channel | Status | Detail | Matched entry | Source |
 |---|---------|--------|--------|---------------|--------|
 | 101 | Star Plus | NO MATCH | no source entry matched | - | - |
-| 102 | Colors | OK | 9.1 Mbps, 13.5x realtime | Colors (576p) | iptv-org India |
+| 102 | Colors | OK | 22.9 Mbps, 37.5x realtime | Colors (576p) | iptv-org India |
 | 103 | Zee TV | NO MATCH | no source entry matched | - | - |
-| 104 | Sony TV | OK | 17.5 Mbps, 5.6x realtime | Sony Entertainment Television HD (1080p) | iptv-org India |
+| 104 | Sony TV | OK | 91.9 Mbps, 29.7x realtime | Sony Entertainment Television HD (1080p) | iptv-org India |
 | 105 | Star Bharat | NO MATCH | no source entry matched | - | - |
-| 106 | And TV | OK | 3.6 Mbps, 15.9x realtime | &TV International (1080p) | iptv-org Hindi |
-| 107 | Dangal | OK | 5.9 Mbps, 10.2x realtime | Dangal TV (720p) | iptv-org India |
-| 108 | Dangal 2 | OK | 2.9 Mbps, 3.5x realtime | Dangal 2 (720p) | iptv-org India |
-| 109 | Big Magic | OK | 8.3 Mbps, 1.3x realtime | Big Magic (576p) | iptv-org India |
-| 110 | Shemaroo TV | OK | 3.8 Mbps, 1.5x realtime | Shemaroo TV (720p) | iptv-org India |
-| 111 | Shemaroo Umang | OK | 3.0 Mbps, 0.6x realtime | Shemaroo Umang (720p) | iptv-org India |
-| 112 | Manoranjan TV | OK | 3.6 Mbps, 1.8x realtime | Manoranjan TV (720p) | iptv-org India |
+| 106 | And TV | OK | 30.9 Mbps, 132.6x realtime | &TV International (1080p) | iptv-org Hindi |
+| 107 | Dangal | OK | 5.3 Mbps, 9.9x realtime | Dangal TV (720p) | iptv-org India |
+| 108 | Dangal 2 | OK | 4.4 Mbps, 10.3x realtime | Dangal 2 (720p) | iptv-org India |
+| 109 | Big Magic | OK | 6.1 Mbps, 0.9x realtime | Big Magic (576p) | iptv-org India |
+| 110 | Shemaroo TV | OK | 4.1 Mbps, 1.6x realtime | Shemaroo TV (720p) | iptv-org India |
+| 111 | Shemaroo Umang | OK | 3.7 Mbps, 0.7x realtime | Shemaroo Umang (720p) | iptv-org India |
+| 112 | Manoranjan TV | OK | 4.0 Mbps, 2.0x realtime | Manoranjan TV (720p) | iptv-org India |
 | 113 | Anmol TV | NO MATCH | no source entry matched | - | - |
 | 114 | Zee Dil Se | GEO? | HTTP 403 | Zee Dil Se (1080p) | iptv-org India |
-| 115 | Epic TV | OK | 30.0 Mbps, 6.8x realtime | Epic TV Digital (1080p) | iptv-org India |
-| 116 | DD National | OK | 3.5 Mbps, 1.8x realtime | DD National (576p) | iptv-org India |
-| 201 | Zee Cinema | OK | 5.1 Mbps, 0.6x realtime | Zee Cinema HD (1080p) | iptv-org India |
+| 115 | Epic TV | OK | 20.5 Mbps, 4.9x realtime | Epic TV Digital (1080p) | iptv-org India |
+| 116 | DD National | OK | 2.5 Mbps, 1.4x realtime | DD National (576p) | iptv-org India |
+| 201 | Zee Cinema | OK | 0.9 Mbps, 1.0x realtime | Zee Cinema HD (1080p) | iptv-org India |
 | 202 | Sony Max 2 | NO MATCH | no source entry matched | - | - |
 | 203 | Star Gold 2 | NO MATCH | no source entry matched | - | - |
 | 204 | Star Utsav Movies | NO MATCH | no source entry matched | - | - |
-| 205 | Goldmines | OK | 3.9 Mbps, 2.0x realtime | Goldmines (576p) | iptv-org India |
+| 205 | Goldmines | OK | 5.4 Mbps, 2.7x realtime | Goldmines (576p) | iptv-org India |
 | 206 | Goldmines Bollywood | GEO? | HTTP 403 | Goldmines Bollywood (576p) | iptv-org India |
-| 207 | B4U Movies | OK | 3.4 Mbps, 1.7x realtime | B4U Movies (576p) | iptv-org India |
+| 207 | B4U Movies | OK | 3.9 Mbps, 1.9x realtime | B4U Movies (576p) | iptv-org India |
 | 208 | Zee Bollywood | NO MATCH | no source entry matched | - | - |
-| 209 | Colors Cineplex | OK | 20.6 Mbps, 31.0x realtime | Colors Cineplex (576p) | iptv-org India |
-| 210 | Zee Action | OK | 3.5 Mbps, 1.6x realtime | Zee Action (576p) | iptv-org India |
-| 211 | Manoranjan Grand | OK | 3.6 Mbps, 1.8x realtime | Manoranjan Grand (720p) | iptv-org India |
-| 212 | Anmol Cinema | OK | 3.5 Mbps, 1.6x realtime | Anmol Cinema (576p) | iptv-org India |
+| 209 | Colors Cineplex | OK | 86.5 Mbps, 100.3x realtime | Colors Cineplex (576p) | iptv-org India |
+| 210 | Zee Action | OK | 2.8 Mbps, 1.3x realtime | Zee Action (576p) | iptv-org India |
+| 211 | Manoranjan Grand | OK | 3.8 Mbps, 2.1x realtime | Manoranjan Grand (720p) | iptv-org India |
+| 212 | Anmol Cinema | OK | 2.1 Mbps, 1.0x realtime | Anmol Cinema (576p) | iptv-org India |
 | 213 | Sony Wah | NO MATCH | no source entry matched | - | - |
 | 214 | Star Gold Romance | NO MATCH | no source entry matched | - | - |
 | 215 | Star Gold Thrills | NO MATCH | no source entry matched | - | - |
 | 216 | Star Gold Select | NO MATCH | no source entry matched | - | - |
 | 217 | Zee Classic | GEO? | HTTP 403 | Zee Cine Classic (1080p) | iptv-org India |
-| 218 | B4U Kadak | OK | 3.6 Mbps, 1.7x realtime | B4U Kadak (576p) | iptv-org India |
+| 218 | B4U Kadak | OK | 4.2 Mbps, 2.0x realtime | B4U Kadak (576p) | iptv-org India |
 | 219 | Star Movies | NO MATCH | no source entry matched | - | - |
 | 220 | Sony Pix | NO MATCH | no source entry matched | - | - |
 | 601 | Star Sports 1 Hindi | NO MATCH | no source entry matched | - | - |
 | 602 | Star Sports 1 | NO MATCH | no source entry matched | - | - |
 | 603 | Star Sports 2 | NO MATCH | no source entry matched | - | - |
 | 604 | Sony Sports Ten 3 | NO MATCH | no source entry matched | - | - |
-| 605 | DD Sports | OK | 2.6 Mbps, 5.7x realtime | DD Sports (1080p) | iptv-org India |
+| 605 | DD Sports | OK | 69.9 Mbps, 163.8x realtime | DD Sports (1080p) | iptv-org India |
 | 606 | Star Sports Select 1 | NO MATCH | no source entry matched | - | - |
-| 301 | Aaj Tak | OK | 0.8 Mbps, 3.2x realtime | Aaj Tak HD (1080p) | iptv-org India |
-| 302 | ABP News | OK | 1.1 Mbps, 2.9x realtime | ABP News (1080p) | iptv-org India |
-| 303 | India TV | OK | 1.0 Mbps, 2.4x realtime | India TV (1080p) | iptv-org India |
-| 304 | NDTV India | OK | 7.6 Mbps, 2.3x realtime | NDTV India (1080p) | iptv-org India |
-| 305 | Zee News | OK | 8.8 Mbps, 2.5x realtime | Zee News (1080p) | iptv-org India |
-| 306 | News18 India | OK | 0.5 Mbps, 3.1x realtime | News18 India (1080p) | iptv-org India |
-| 307 | Republic Bharat | OK | 3.5 Mbps, 1.8x realtime | Republic Bharat (576p) | iptv-org India |
-| 308 | India Today | OK | 6.5 Mbps, 20.8x realtime | India Today (1080p) | iptv-org India |
-| 309 | TV9 Bharatvarsh | OK | 137.9 Mbps, 34.6x realtime | TV9 Bharatvarsh (1080p) | iptv-org India |
-| 310 | DD News | OK | 7.0 Mbps, 1.5x realtime | DD News HD (1080p) | iptv-org India |
-| 401 | Aastha | OK | 3.4 Mbps, 1.8x realtime | Aastha (576p) | iptv-org India |
-| 402 | Aastha Bhajan | OK | 1.6 Mbps, 4.6x realtime | Aastha Bhajan (720p) | iptv-org India |
-| 403 | Sanskar | OK | 1.5 Mbps, 5.6x realtime | Sanskar TV (1080p) | iptv-org India |
-| 404 | Aastha Prime | OK | 3.9 Mbps, 13.2x realtime | Aastha Prime 1 (720p) | iptv-org India |
-| 501 | Food Food | OK | 1.4 Mbps, 4.6x realtime | Food Food (1080p) | iptv-org India |
+| 301 | Aaj Tak | OK | 0.9 Mbps, 3.4x realtime | Aaj Tak HD (1080p) | iptv-org India |
+| 302 | ABP News | OK | 1.1 Mbps, 3.0x realtime | ABP News (1080p) | iptv-org India |
+| 303 | India TV | OK | 1.3 Mbps, 3.4x realtime | India TV (1080p) | iptv-org India |
+| 304 | NDTV India | OK | 7.1 Mbps, 2.1x realtime | NDTV India (1080p) | iptv-org India |
+| 305 | Zee News | OK | 11.8 Mbps, 2.8x realtime | Zee News (1080p) | iptv-org India |
+| 306 | News18 India | OK | 0.5 Mbps, 3.3x realtime | News18 India (1080p) | iptv-org India |
+| 307 | Republic Bharat | OK | 3.7 Mbps, 1.8x realtime | Republic Bharat (576p) | iptv-org India |
+| 308 | India Today | OK | 6.1 Mbps, 19.4x realtime | India Today (1080p) | iptv-org India |
+| 309 | TV9 Bharatvarsh | OK | 136.8 Mbps, 31.9x realtime | TV9 Bharatvarsh (1080p) | iptv-org India |
+| 310 | DD News | OK | 2.0 Mbps, 0.5x realtime | DD News (1080p) | iptv-org India |
+| 401 | Aastha | OK | 4.2 Mbps, 2.0x realtime | Aastha (576p) | iptv-org India |
+| 402 | Aastha Bhajan | OK | 5.9 Mbps, 19.0x realtime | Aastha Bhajan (720p) | iptv-org India |
+| 403 | Sanskar | OK | 4.7 Mbps, 16.4x realtime | Sanskar TV (1080p) | iptv-org India |
+| 404 | Aastha Prime | OK | 4.7 Mbps, 12.0x realtime | Aastha Prime 1 (720p) | iptv-org India |
+| 501 | Food Food | OK | 2.1 Mbps, 5.7x realtime | Food Food (1080p) | iptv-org India |
 | 502 | Shemaroo Filmi Gaane | GEO? | HTTP 403 | Shemaroo Filmi Gaane (1080p) | iptv-org India |
 | 503 | B4U Music | OK | speed n/a | B4U Music (576p) | iptv-org India |
 | 504 | Zee Zest | NO MATCH | no source entry matched | - | - |
